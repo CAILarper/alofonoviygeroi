@@ -1,0 +1,6 @@
+{
+  "name": "ДРЕВНИЕ 3D — Арена Света и Тьмы",
+  "description": "3D-MOBA прямо в браузере: выбери из 17 героев, сражайся 5 на 5 на трёх линиях, зачищай лесные лагеря, собирай артефакты и разрушь Трон Тьмы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
